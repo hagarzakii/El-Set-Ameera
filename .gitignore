@@ -1,0 +1,17 @@
+# Environment variables
+config.env
+
+# Dependencies
+node_modules/
+
+# Uploaded images
+public/img/users/*
+public/img/recipes/*
+
+# Keep default images
+!public/img/users/default-user.jpg
+!public/img/recipes/default-recipe.jpg
+
+# Editor files
+.vscode/
+.idea/
